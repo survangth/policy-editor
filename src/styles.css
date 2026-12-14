@@ -1,1 +1,24 @@
+hhtml, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+/* Make Foblex Flow arrows visible */
+.f-connection-path {
+  stroke: #475569 !important;
+  stroke-width: 2px !important;
+  fill: none !important;
+}
+
+.f-connection:hover .f-connection-path {
+  stroke: #8b5cf6 !important;
+  stroke-width: 3px !important;
+  cursor: pointer;
+}
+
+
 /* You can add global styles to this file, and also import other style files */
